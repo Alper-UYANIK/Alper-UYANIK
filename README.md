@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Alper 👋
 
-<!--
-**Alper-UYANIK/Alper-UYANIK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**R&D Embedded Systems Engineer**
 
-Here are some ideas to get you started:
+I design schematics and multilayer PCBs, write STM32 firmware, and share my builds on YouTube.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![YouTube](https://img.shields.io/badge/YouTube-BitOfElectronics-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@bitofelectronics)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alper%20Uyan%C4%B1k-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alper-uyanik-154827259/)
+
+## 🔧 What I work with
+
+- **Hardware design:** Schematic capture, multilayer PCB layout, DFM, EMC, controlled impedance
+- **Embedded:** STM32, Embedded C, Modbus RTU/TCP, SPI, I2C, UART, RS-485, Ethernet
+- **Tools:** Altium Designer, KiCad, LTspice, SolidWorks
